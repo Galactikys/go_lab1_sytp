@@ -10,6 +10,7 @@
 | 2 | Модульная архитектура, интерфейсы и обработка ошибок | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab02/evidence/lab02) | [lab02](https://github.com/Galactikys/au_guard/tree/lab02) |
 | 3 | Потоковый CLI для событий JSONL | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab03/evidence/lab03) | [lab03](https://github.com/Galactikys/au_guard/tree/lab03) |
 | 4 | Ограниченный конкурентный конвейер | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab04/evidence/lab04) | [lab04](https://github.com/Galactikys/au_guard/tree/lab04) |
+| 5 | Гонки, зависания и штатная остановка | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab05/evidence/lab05) | [lab05](https://github.com/Galactikys/au_guard/tree/lab05) |
 
 ## Цель ЛР1
 
