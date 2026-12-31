@@ -13,6 +13,7 @@
 | 5 | Гонки, зависания и штатная остановка | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab05/evidence/lab05) | [lab05](https://github.com/Galactikys/au_guard/tree/lab05) |
 | 6 | Безопасное чтение и атомарная запись файлов | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab06/evidence/lab06) | [lab06](https://github.com/Galactikys/au_guard/tree/lab06) |
 | 7 | Безопасный запуск внешнего процесса | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab07/evidence/lab07) | [lab07](https://github.com/Galactikys/au_guard/tree/lab07) |
+| 8 | Защищённый HTTP API для приёма событий | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab08/evidence/lab08) | [lab08](https://github.com/Galactikys/au_guard/tree/lab08) |
 
 ## Цель ЛР1
 
