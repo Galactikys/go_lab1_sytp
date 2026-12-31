@@ -11,6 +11,7 @@
 | 3 | Потоковый CLI для событий JSONL | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab03/evidence/lab03) | [lab03](https://github.com/Galactikys/au_guard/tree/lab03) |
 | 4 | Ограниченный конкурентный конвейер | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab04/evidence/lab04) | [lab04](https://github.com/Galactikys/au_guard/tree/lab04) |
 | 5 | Гонки, зависания и штатная остановка | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab05/evidence/lab05) | [lab05](https://github.com/Galactikys/au_guard/tree/lab05) |
+| 6 | Безопасное чтение и атомарная запись файлов | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab06/evidence/lab06) | [lab06](https://github.com/Galactikys/au_guard/tree/lab06) |
 
 ## Цель ЛР1
 
