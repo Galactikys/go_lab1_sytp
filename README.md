@@ -2,6 +2,17 @@
 
 Дисциплина «Специализированные языки и технологии программирования».
 
+## Лабораторные работы по Go
+
+| ЛР | Тема | Материалы | Код |
+| --- | --- | --- | --- |
+| 1 | Воспроизводимое окружение Go в ОС Альт | [Данные стенда](https://github.com/Galactikys/go_lab1_sytp/tree/9d42229357be4a341201bf14d6fe84861c29e7df/evidence) | [ЛР1](https://github.com/Galactikys/go_lab1_sytp/tree/9d42229357be4a341201bf14d6fe84861c29e7df) |
+| 2 | Модульная архитектура, интерфейсы и обработка ошибок | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab02/evidence/lab02) | [lab02](https://github.com/Galactikys/au_guard/tree/lab02) |
+| 3 | Потоковый CLI для событий JSONL | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab03/evidence/lab03) | [lab03](https://github.com/Galactikys/au_guard/tree/lab03) |
+| 4 | Ограниченный конкурентный конвейер | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab04/evidence/lab04) | [lab04](https://github.com/Galactikys/au_guard/tree/lab04) |
+
+## Цель ЛР1
+
 Цель работы — проверить, что повторная сборка программы из чистой копии репозитория даёт побайтово идентичный исполняемый файл.
 
 ## Стенд
