@@ -14,6 +14,7 @@
 | 6 | Безопасное чтение и атомарная запись файлов | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab06/evidence/lab06) | [lab06](https://github.com/Galactikys/au_guard/tree/lab06) |
 | 7 | Безопасный запуск внешнего процесса | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab07/evidence/lab07) | [lab07](https://github.com/Galactikys/au_guard/tree/lab07) |
 | 8 | Защищённый HTTP API для приёма событий | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab08/evidence/lab08) | [lab08](https://github.com/Galactikys/au_guard/tree/lab08) |
+| 9 | Аутентификация, роли и подтверждение опасных действий | [Результаты проверки](https://github.com/Galactikys/au_guard/tree/lab09/evidence/lab09) | [lab09](https://github.com/Galactikys/au_guard/tree/lab09) |
 
 ## Цель ЛР1
 
